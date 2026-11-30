@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <phonebooks>
+        <phonebook>
+            <name>홍유찬</name>
+            <tel>010-1231-1434</tel>
+        </phonebook>
+        
+        <phonebook>
+            <name>이주노</name>
+            <tel>010-3331-1111</tel>
+        </phonebook>
+        
+        <phonebook>
+            <name>준호리</name>
+            <tel>010-2221-5551</tel>
+        </phonebook>
+        <phonebook>
+            <name>유찬홍</name>
+            <tel>010-1111-5551</tel>
+        </phonebook>
+        <phonebook>
+            <name>찬홍준</name>
+            <tel>010-1231-1241</tel>
+        </phonebook>
+
+[{"name": "홍유찬", "tel": "010-1231-1434"},
+    {"name": "이주노", "tel": "010-3331-1111"},
+    {"name": "준호리", "tel": "010-2221-5551"},
+    {"name": "유찬홍", "tel": "010-1111-5551"},
+    {"name": "찬홍준", "tel": "010-1231-1241"}]
+</phonebooks>

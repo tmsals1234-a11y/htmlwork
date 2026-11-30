@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://naturalintelligence.github.io/fast-xml-parser/lib/fxp.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+    *{
+        border: 1px solid red;
+    }
+        .header{
+            display: flex;
+            background-color: black;
+            color: white;
+            justify-content: center;
+            align-items: center;
+            height: 100px;
+            font-size: 50px;
+            position: relative;
+        }
+        .header1{
+            display: flex;
+            
+            align-items: center;
+        }
+        .search{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto;
+        }
+        .header2{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: blue;
+            height: 80px;
+            width: 50px;
+            position: absolute;
+            right: 0;
+        }
+        .wrap{
+            display: flex;
+            justify-content: space-between;
+        }
+        .pic>img{
+            border-radius: 50%;
+            object-fit: cover;
+            border:1px solid black;
+        }
+        .content{
+            display: flex;
+            flex-direction: column;
+        }
+        .pic{width: auto;}
+        .content{width: 80%;}
+        .arrow{width: 5%;}
+
+        .content{justify-content: center;}
+        .arrow{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+      
+        .content{
+            padding-left: 10px;
+        }
+        .content > span{
+            margin-bottom: 10px;
+        }
+        #clue{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+        }
+    </style>
+
+
+</head>
+<body>
+    <header class="header">
+        <div class="header1">Contacts</div>
+        <div class="header2">+</div>
+    </header>
+    
+    <header class="search">
+        <input type="text" class="search1" value="search" >
+        <i id="clue" class="fa-solid fa-magnifying-glass"></i>
+    </header>
+    
+    
+    <script>
+        xhttp = new XMLHttpRequest();
+        xhttp.open("get","/phonebook/phonebookMain.xml");
+        xhttp.send();
+        xhttp.onload = function(){
+            data = xhttp.responseText;
+            console.log(data)
+        
+
+
+        const xml = new DOMParser();
+        const doc = xml.parseFromString(data,"text/xml");
+
+        console.log("xml분석",doc.getElementsByTagName("name"));
+        // console.log("xml분석",doc.getElementsByTagName("name")[0].innerHTML);
+        // console.log("xml분석",doc.getElementsByTagName("name")[0].textContent);
+
+        const xmlParser = new fxp.XMLParser();
+        let obj = xmlParser.parse(data);
+
+        console.log("xml->json", obj);
+
+        obj = obj["phonebooks"]["phonebook"];
+
+        const body = document.querySelector("body");
+        
+        for(let i=0;i<obj.length;i++){
+            const img = obj[i]["img"];
+            const name=obj[i]["name"];
+            const tel=obj[i]["tel"];
+            const pb=`<div class="wrap" onclick="location.href='phonebook_proc.html?img=${img}&name=${name}&tel=${tel}'">
+                <div class="pic"><img src="${img}" width="100px" height="100px"></div>
+                <div class="content"><span>${name}</span><span>${tel}</span></div>
+                <div class="arrow"><span>&gt</span></div>
+                </div>
+                `
+            console.log(img,name,tel);
+            body.innerHTML+=pb+"<hr>";
+        }
+    
+    
+    }
+    </script>
+</body>
+</html>

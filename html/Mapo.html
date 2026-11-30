@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header{
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+        }          
+       
+        .ul1{
+            display: flex;
+            text-align: left;
+            margin-top: 1px;
+            }
+
+        ul li{
+            padding: 1px 5px;
+            list-style: none;
+            justify-content: row;
+        }
+        .ul2{
+            text-align: right;
+            display: flex;
+            margin-top: 1px;
+            
+        }
+        main{
+            background-color: gray;
+            height: 1000px;
+        }
+        .container{
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            background-color: gray;
+        }
+
+        .box1{
+            width: 200px;
+            height: ;
+            border: 1px solid blue;
+        }
+        .box{
+            min-width: 100px;
+            height: 100px;
+            
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+        }
+        .ul3{
+            font-size: 20px;
+            display: flex;
+            height: 50px;
+            word-spacing: 70px;
+            background-color: blue;
+            justify-content: space-between;
+            
+        }
+        input{
+            background-color: white;
+            border: none;
+            width: 300px;
+            height: 25px;
+            border-radius: 40px;
+            padding-top: 1px;   
+        }
+         
+    </style>
+
+
+</head>
+<body>
+    <div class="header">
+        <ul class="ul1">
+            <li>마포구청</li>
+            <li>보건소</li>
+            <li>평생학습포털</li>
+            <li>동주민센터</li>
+            <li>문화관광</li>
+            <li>마포청년정보</li>
+            <li>교육의 달</li>
+            <li>마포구의회</li>
+        </ul>
+        <ul class="ul2">
+            <li>구정소식 문자알림</li>
+            <li>로그인</li>
+            <li>마이페이지</li>
+            <li>언어선택</li>
+        </ul>
+
+    </div>
+
+    <main>
+        <ul class="ul3">
+            <li>전자민원창구</li>
+            <li>소통과참여</li>
+            <li>마포구소개</li>
+            <li>분야별정보</li>
+            <li class="search-box">   
+            <input type="text" name="" id="">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <style>
+            .search-box{
+                position: relative;
+            }
+            .search-box input{
+            
+            }
+            .search-box i{
+                position: absolute;
+                left: 260px;
+                top: 5px;
+                }
+    </style></li>
+        </ul>
+
+
+    
+        <div class="container">
+            
+            
+            <div class="box">사회복지</div>
+            <div class="box">안전마포</div>
+            <div class="box">일자리/경제</div>
+            <div class="box">교육</div>
+            <div class="box">교통</div>
+            <div class="box">환경</div>
+            <div class="box">건축</div>
+            <div class="box">동물복지</div>
+            <div class="box">건강정보</div>
+            <div class="box">아동친화</div>
+            <div class="box">베이비시터</div>
+        </div>
+    </main>
+
+
+
+</body>
+</html>

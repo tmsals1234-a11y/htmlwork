@@ -1,0 +1,16 @@
+AJAX통신-비동기통신(*******)
+사용자하는 함수의 종류가 다양
+최초비동기 통신객체로 만들어진 객체
+XMLHttpRequest
+
+변수명을 정할 때는 내마음대로......
+const xhttp=new XMLHttpRequest();
+
+const형변수는 처음 초기할 때 입력되고 
+이후 변경이 되지 않는 속성
+
+객체(*)변수는 속성과 함수를 접근할 수있다.
+xhttp.open() -함수
+xhttp.send() -함수
+xhttp.onreadystatechange -변수
+

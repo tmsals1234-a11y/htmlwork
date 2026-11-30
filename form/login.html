@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="get" action="/login_proc.html">
+    <fieldset>
+        <legend>로그인(get)</legend>
+        <label for="id">아이디</label>
+        <input type="text" name="id" id="id" placeholder="아이디입력">
+        <p></p>
+        <label for="password">패스워드</label>
+        <input type="password" name="passsword" id="password" placeholder="패스워드입력">
+        <p></p>
+        <input type="submit" value="로그인">
+    </fieldset>
+    </form>
+
+    <style>
+        /* flex 기본은 100%, px 처리를 할 경우 크기 고정 */
+        .wrap{display: flex;width: 225px;border: 1px solid red;}
+        .input{
+            width: 175px;
+        }
+        .wrap>input[type="submit"]{
+            width: 50px;
+        }
+    </style>    
+    <form method="post" action="/login_proc.html">
+    <fieldset>
+        <legend>로그인(post)</legend>
+        <div class="wrap">
+        <div class="input">
+        <input type="text" name="id" id="id" placeholder="아이디입력">
+        <input type="password" name="passsword" id="password" placeholder="패스워드입력">
+        </div>
+        <input type="submit" value="로그인">
+        </div>
+    </fieldset>
+    </form>
+    <style>
+        .wrap2{
+            display: flex;
+        }
+        /* 하위태그가 80%일때 상위태그를 100%로 둘 떄의 80%다. */
+        .input2{width: 80%;}
+        .input2>input{
+            width: 98%;
+        }
+        .wrap2>input[type="submit"]{
+            width: 17%;
+        }
+    </style>
+    <form method="post" action="/login_proc.html">
+    <fieldset>
+        <legend>로그인(post)</legend>
+        <div class="wrap2">
+        <div class="input2">
+        <input type="text" name="id" id="id" placeholder="아이디입력">
+        <input type="password" name="passsword" id="password" placeholder="패스워드입력">
+        </div>
+        <input type="submit" value="로그인">
+        </div>
+    </fieldset>
+    </form>
+</body>
+</html>

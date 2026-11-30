@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .wrap{
+            display: flex;
+            justify-content: space-between;
+        }
+        .pic>img{
+            border-radius: 50%;
+            object-fit: cover;
+            border:1px solid black;
+        }
+        .content{
+            display: flex;
+            flex-direction: column;
+        }
+        .pic{width: auto;}
+        .content{width: 80%;}
+        .arrow{width: 5%;}
+
+        .content{justify-content: center;}
+        .arrow{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+      
+        .content{
+            padding-left: 10px;
+        }
+        .content > span{
+            margin-bottom: 10px;
+        }
+    </style>
+
+
+</head>
+<body>
+    <script>
+        //데이터를 준비(json-xmlhttprequest 객체 활용)
+        xhttp = new XMLHttpRequest();
+        xhttp.open("get", "/phonebook/phonebook.json");
+        xhttp.send();
+        xhttp.onload=function(){
+            data=xhttp.responseText; //수신데이터(json)
+            console.log(data);
+            //수신데이터를 객체로 변경
+            obj = JSON.parse(data);
+            console.log(obj);            
+
+
+        //백쿼터를 사용하여 줄바꿈 문자열로 처리하고 해당 문자는 폰북리스트의 1개 영역을 구현한 사항
+        
+        const body = document.querySelector("body");
+        // pb 문자열을 5번 반복
+        for(let i=0;i<obj.length;i++){
+            const name=obj[i]["name"];
+            const tel=obj[i]["tel"];
+            const pb=`<div class="wrap">
+                <div class="pic"><img src="https://i.namu.wiki/i/abZPxKt_L98I8ttqw56pLHtGiR5pAV4YYmpR3Ny3_n0yvff5IDoKEQFof7EbzJUSZ_-uzR5S7tzTzGQ346Qixw.webp" alt="사진" width="100px"></div>
+                <div class="content"><span>${name}</span><span>${tel}</span></div>
+                <div class="arrow"><span>&lt</span></div>
+                </div>
+                `
+            console.log(name,tel);
+            body.innerHTML+=pb+"<hr>";
+        }
+    }
+    </script>
+</body>
+</html>

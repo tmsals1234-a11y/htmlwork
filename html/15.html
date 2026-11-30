@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+.org{
+  display: flex; 
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+  align-items: center; /*아래의 태그를 세로 중앙정렬, justify-content는 가로 중앙정렬*/
+
+}
+
+body{
+    margin: 0 auto;
+}
+.fa-accusoft{
+    font-size: 50px;
+}
+
+
+/* font 관련 속성은 상속이 일어남. 하지만 a 태그는 별도 처리 */
+/* a태그는 text가 상속되지 않으며 별도로 설정해야한다. a:link, a:purple, a:visit */
+
+.logo{
+    font-size: 20px;
+    
+}
+.nav{
+    display: flex;
+    gap: 50px;
+    padding: 0px;
+    list-style: none;
+}
+
+li:hover{
+    color: black;
+    background-color: white;
+    border-bottom: 2px solid gray;
+}
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+.menu>li{
+    padding: 12px 8px;
+}
+
+.main{
+    background-color: gray;
+}
+
+@media(max-width:800px){
+    .nav{
+        visibility: hidden;
+    }
+}
+
+.menu-bar{
+    display: none;
+}
+    </style>
+
+
+</head>
+<body>
+    <header class="org">
+        
+        <div class="logo">
+            <i class="fa-brands fa-accusoft"></i>
+            Myoungji
+        </div>
+        
+        
+        <ul class="nav">
+            <li>회사소개</li>
+            <li>사업안내</li>
+            <li>예약안내</li>
+            <li>갤러리</li>
+            <li>게시판</li>
+        </ul>
+        
+        <ul class="menu">
+            <li><i class="fa-solid fa-envelope"></i></li>
+            <li><i class="fa-solid fa-camera"></i></li>
+            <li><i class="fa-solid fa-user-plus"></i></li>
+        </ul>
+    </header>
+<i class="fa-solid fa-bars menubar" menu-bar></i>
+
+    <main class="main"></main>
+</body>
+</html>

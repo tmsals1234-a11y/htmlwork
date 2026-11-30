@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+</head>
+<body>
+    <header class="header">
+        <div class="navbar">
+        <div class="navbar_logo" onclick="location.href='/'">
+            <i class="fa-brands fa-accusoft"></i>
+            <span>MYOUNGJI</span>
+        </div>
+
+        <ul class="navbar_menu">
+            <li>회사소개</li>
+            <li>사업안내</li>
+            <li>예약안내</li>
+            <li>갤러리</li>
+            <li>
+                <a href="board.html">게시판</a>
+            </li>
+        </ul>
+
+        <ul class="navbar_icon">
+            <li>
+                <i class="fa-solid fa-envelope"></i>
+            </li>
+            <li>
+                <i class="fa-solid fa-camera"></i>
+            </li>
+            <li>
+                <a href="login.html"><i class="fa-solid fa-user-plus"></a></i>
+            </li>
+           
+        </ul>
+
+        <i class="fa-solid fa-bars menu-bar"></i>
+    </div>
+    </header>
+
+
+    <main class="main">
+        <div class="main_memeberwrap">
+            <div class="wrap">
+        <h3>회원가입</h3>
+        <p>회원이 되어 다양한 혜택을 경험해보세요</p>
+        <p>
+            <ul class="login">
+                <li>아이디</li>
+                <li><input type="text" name="id" id="id" placeholder="아이디 입력(6~20자)"><input type="button" value="중복확인"></li>
+                <li>비밀번호<input type="password" name="passsword" id="passsword" placeholder="비밀번호 입력(문자,숫자특수문자 포함 8~20자)"></li>
+                <li>비밀번호 확인<input type="password" name="passsword-c" id="passsword-c" placeholder="비밀번호 재확인"></li>
+                <li>이름 <input type="text" name="name" id="name" placeholder="이름을 입력해주세요"></li>
+                <li>전화번호 <input type="tel" name="tel" id="tel" placeholder="휴대폰 번호 입력('-' 제외 11자리 입력)"></li>
+                <li>이메일 주소 </li>
+                <li><input type="text" name="email1" id="email1" placeholder="이메일 주소"> @ <input type="email2" name="email2" id="email2" placeholder="naver.com"></li>
+                <li>생년월일</li>
+                <li><input type="number" name="year" id="year" placeholder="년"> <input type="number" name="month" id="month" placeholder="월">    <input type="number" name="day" id="day" placeholder="일"></li>
+                <li class="btn"><input type="button" value="가입하기"> </li>
+                <li class="btn"><input type="button" value="가입취소"> </li>
+             
+            </ul>
+        </p>
+        </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <p>나 홍유찬인데</p>
+        <p>주소:서울시 서대문구 | 대표전화:02-222-2222</p>
+        <p>이메일:contact@gmail.com</p>
+        <p>@2026 나 홍유찬인데.ALL Right Reserved</p>
+    </footer>
+</body>
+</html>

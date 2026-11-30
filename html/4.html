@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    h1,h2,h3,p{
+        margin-top: 0;
+    }
+
+    .header{
+        background: red;
+        color: white;
+    }
+    .menu{
+        display: flex;
+        gap: 30px;
+
+    }
+    a{
+        text-decoration: none;
+        color: black;
+    }
+    .main>div{
+        margin-bottom: 10px;
+    }
+
+    button{
+        cursor: pointer;
+        border: none;
+        color: white;
+        background-color: black;
+    }
+
+     button:hover{
+        opacity: 0.7;
+    }
+    .footer>div{
+        margin: 0 auto;
+        text-align: center;
+    }
+    .footer p{
+        margin-bottom: 0
+    }
+    .footer{
+        color: white;
+        background-color: plum;
+    }
+    .card{
+        min-width: 200px;
+            border: 3px solid gray;
+            border-radius: 10px;
+            background-color: white;
+            padding: 10px;
+            
+    }
+    .card:hover{
+        background-color: gray;
+        color: skyblue;
+    }
+    .cards{
+        display: flex;
+        gap: 30px;
+    }
+    .header, .main, .footer{
+    padding: 20px;
+    }
+     html, body{
+           min-height: 100%;
+        }
+        body{
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .main{
+            flex: 1;
+        }
+
+</style>
+
+
+</head>
+<body>
+    
+    <header class="header">
+        <h2>홍유찬의 세계</h2>
+       
+    </header>
+    <main class="main">
+        <nav class="menu">
+          <a href="#">홍유찬</a>
+          <a href="#">유찬홈</a>
+          <a href="#">돼지홍유찬</a>
+          <a href="#">홍유찬바보</a>
+        </nav>
+    </main>
+
+
+    <main class="main">
+        <h1>홍유찬 바보</h1>
+        <p>업무 현황을 관리하는 홍유찬입니다</p>
+        
+        <section class="cards">
+            <article class="card">
+                <h2>회원수 </h2>
+                <h2>1250명</h2>
+                <button>상세보기</button>
+            </article>
+            
+            <article class="card">
+                 <h2>게시글 </h2>
+                <h2>350명</h2>
+                <button>상세보기</button>
+            </article>
+
+            <article class="card">
+               <h2>문의사항 </h2>
+                <h2>120명</h2>
+                <button>상세보기</button>
+            </article>
+
+
+        </section>
+
+        <div>
+            <h2>유찬 검색</h2>
+            <input type="text" placeholder="유찬검색 하세요">
+            <button>검색</button>
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <div>
+            <p>홍유찬의 회사</p>
+            <p>주소: 유찬시</p>
+            <p>이메일: 유찬@네이버 유찬</p>
+            <p>2026년은 홍유찬의 해</p>
+        </div>
+    </footer>
+</body>
+</html>

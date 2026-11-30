@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            width: 50%;
+            margin: 0 auto;
+        }
+        .wrap{
+            border: 10px solid #4aafb5;
+            background-color: white;
+            width: 100%;
+            padding: 10px;
+            margin: auto;
+            
+        }
+        .login{
+            list-style: none;
+            padding: 0;
+        }
+        .login>:nth-child(2)>input[type="text"]{
+            width: 70%;
+            margin-bottom: 10px;
+            height: 30px;
+        }
+        .login>:nth-child(2)>input[type="button"]{
+            position: absolute;
+            left: 692px;
+            height: 35px;
+            color: white;
+            background-color: rgba(18, 18, 62, 0.8);
+        }
+        .login input[type="password"]{
+            width: 100%;
+            margin-bottom: 10px;
+            height: 30px;
+        }
+        .login>:nth-child(5)>input{
+            width: 100%;
+            margin-bottom: 10px;
+            height: 30px;
+        }
+        .login>:nth-child(6)>input{
+            width: 100%;
+            margin-bottom: 10px;
+            height: 30px;
+        }
+        .login>:nth-child(8)>input{
+            width: 40%;
+            margin-bottom: 10px;
+            height: 30px;
+        }
+        .login>:nth-child(10)>input{
+        
+            margin-top: 10px;
+            margin-bottom: 10px;
+            height: 30px;
+        }
+        .login>:nth-child(11)>input{
+            margin-top: 10px;
+            margin-bottom: 10px;
+            width: 30%;
+        }
+        .login>:nth-child(12)>input{
+            margin-top: 10px;
+            margin-bottom: 10px;
+            width: 30%;
+        }
+        .btn{
+            display: inline;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <h3>회원가입</h3>
+        <p>회원이 되어 다양한 혜택을 경험해보세요</p>
+        <p>
+            <ul class="login">
+                <li>아이디</li>
+                <li><input type="text" name="id" id="id" placeholder="아이디 입력(6~20자)"><input type="button" value="중복확인"></li>
+                <li>비밀번호<input type="password" name="passsword" id="passsword" placeholder="비밀번호 입력(문자,숫자특수문자 포함 8~20자)"></li>
+                <li>비밀번호 확인<input type="password" name="passsword-c" id="passsword-c" placeholder="비밀번호 재확인"></li>
+                <li>이름 <input type="text" name="name" id="name" placeholder="이름을 입력해주세요"></li>
+                <li>전화번호 <input type="tel" name="tel" id="tel" placeholder="휴대폰 번호 입력('-' 제외 11자리 입력)"></li>
+                <li>이메일 주소 </li>
+                <li><input type="text" name="email1" id="email1" placeholder="이메일 주소"> @ <input type="email2" name="email2" id="email2" placeholder="naver.com"></li>
+                <li>생년월일</li>
+                <li><input type="number" name="year" id="year" placeholder="년"> <input type="number" name="month" id="month" placeholder="월">    <input type="number" name="day" id="day" placeholder="일"></li>
+                <li class="btn"><input type="button" value="가입하기"> </li>
+                <li class="btn"><input type="button" value="가입취소"> </li>
+             
+            </ul>
+        </p>
+        </div>
+</body>
+</html>

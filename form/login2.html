@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            /* width: fit-content; */
+            width: 50%;
+            margin: 0 auto;
+        }
+       #wrap{
+        background-color: rgba(152, 151, 151, 0.5);
+        border-radius: 10px;
+        width: 100%;
+        justify-content: center;
+        padding-top: 10px;
+        padding-left: 15px;
+    } 
+    #wrap>h3{
+        color: purple;
+    }
+    .loginbox{
+        list-style: none;
+        padding: 0;
+
+    }
+    .loginbox>:nth-child(1)>input{
+        width: 90%;
+        height: 20px;
+        background-color: rgb(234, 232, 232);
+        border-radius: 5px;
+    }
+
+    .loginbox input[type="password"]{
+        width: 90%;
+        height: 20px;
+        background-color: rgb(234, 232, 232);
+        border-radius: 5px;
+    }
+    
+    .loginbox input[type="submit"]{
+        width: 95%;
+        height: 30px;
+        background-color: rgba(186, 85, 154,0.5);
+        border-radius: 5px;
+        color: white;
+    }
+    .loginbox>li{
+        padding-bottom: 10px;
+    }
+    </style>
+
+
+</head>
+<body>
+    <form action="login_proc.html" method="post">
+    <div id="wrap">
+        <h3>Login</h3>
+        <p>
+            <ul class="loginbox">
+                <li><input type="text" name="email" id="email" placeholder="email"></li>
+                <li><input type="password" name="passsword" id="passsword" placeholder="passsword"></li>
+                <li><input type="checkbox" name="idsave" id="idsave" checked>아이디 저장하기 
+                    <span><a href="member.html">회원가입</a></span>
+                </li>
+                <li><input type="submit" value="Login"></li>
+            </ul>
+        </p>
+    </div>
+    </form>
+</body>
+</html>

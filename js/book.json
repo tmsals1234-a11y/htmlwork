@@ -1,0 +1,17 @@
+{
+    "title" :"자바프로그래밍 기초",
+    "author" : ["홍유찬돼지","홍유찬바보"],
+    "price": 20000,
+    "print" : function(){
+        console.log(title);
+        },
+    "addbook":{
+        "title" :"자바프로그래밍 기초",
+        "author" : ["홍유찬돼지","홍유찬바보"],
+        "price": 2000
+    }
+
+
+
+
+}

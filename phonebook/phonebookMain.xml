@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <phonebooks>
+        <phonebook>
+            <img>https://randomuser.me/api/portraits/men/1.jpg</img>
+            <name>홍유찬</name>
+            <tel>010-1231-1434</tel>
+        </phonebook>
+        
+        <phonebook>
+            <img>https://randomuser.me/api/portraits/men/12.jpg</img>
+            <name>이주노</name>
+            <tel>010-3331-1111</tel>
+        </phonebook>
+        
+        <phonebook>
+            <img>https://randomuser.me/api/portraits/men/23.jpg</img>
+            <name>준호리</name>
+            <tel>010-2221-5551</tel>
+        </phonebook>
+        <phonebook>
+            <img>https://randomuser.me/api/portraits/men/34.jpg</img>
+            <name>유찬홍</name>
+            <tel>010-1111-5551</tel>
+        </phonebook>
+        <phonebook>
+            <img>https://randomuser.me/api/portraits/men/45.jpg</img>
+            <name>찬홍준</name>
+            <tel>010-1231-1241</tel>
+        </phonebook>
+        
+        <phonebook>
+            <img>https://randomuser.me/api/portraits/men/56.jpg</img>
+            <name>탁현수</name>
+            <tel>010-1234-5678</tel>
+        </phonebook>
+        
+        <phonebook>
+            <img>https://randomuser.me/api/portraits/men/67.jpg</img>
+            <name>정우영</name>
+            <tel>010-1231-9999</tel>
+        </phonebook>
+        
+        <phonebook>
+            <img>https://randomuser.me/api/portraits/men/78.jpg</img>
+            <name>문동훈</name>
+            <tel>010-1231-8888</tel>
+        </phonebook>
+
+    [
+    {"name": "홍유찬", "tel": "010-1231-1434"},
+    {"name": "이주노", "tel": "010-3331-1111"},
+    {"name": "준호리", "tel": "010-2221-5551"},
+    {"name": "유찬홍", "tel": "010-1111-5551"},
+    {"name": "찬홍준", "tel": "010-1231-1241"},
+    {"name": "탁현수", "tel": "010-1234-5678"},
+    {"name": "정우영", "tel": "010-1231-9999"},
+    {"name": "문동훈", "tel": "010-1231-8888"},
+    
+    ]
+</phonebooks>
